@@ -1,0 +1,49 @@
+.identity {
+  padding: 80px 60px;
+  text-align: center;
+  background: #f9fdfc;
+}
+
+.identity-card {
+  background: #fff;
+  display: inline-block;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+}
+
+.identity-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #184f3d;
+}
+
+.identity-card p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.identity-pricing {
+  margin-bottom: 20px;
+}
+
+.identity-pricing p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #184f3d;
+}
+
+.identity-pricing span {
+  display: block;
+  font-size: 14px;
+  color: #666;
+}
+
+.btn-primary {
+  padding: 12px 28px;
+  background: #184f3d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}

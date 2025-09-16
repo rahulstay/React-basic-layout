@@ -1,0 +1,33 @@
+.join {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  background: #fff;
+}
+
+.join-left img {
+  width: 260px;
+  border-radius: 12px;
+}
+
+.join-right {
+  max-width: 500px;
+}
+
+.join-right h2 {
+  font-size: 28px;
+  color: #184f3d;
+  margin-bottom: 15px;
+}
+
+.join-right p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.join-right ul {
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: #444;
+}

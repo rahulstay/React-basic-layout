@@ -1,0 +1,25 @@
+.custom-banking {
+  padding: 80px 60px;
+  background: #fff;
+}
+
+.custom-banking h2 {
+  font-size: 28px;
+  color: #184f3d;
+  margin-bottom: 20px;
+}
+
+.custom-banking ul {
+  margin-bottom: 30px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.btn-secondary {
+  padding: 10px 22px;
+  border: 1px solid #184f3d;
+  border-radius: 25px;
+  background: transparent;
+  color: #184f3d;
+  cursor: pointer;
+}
